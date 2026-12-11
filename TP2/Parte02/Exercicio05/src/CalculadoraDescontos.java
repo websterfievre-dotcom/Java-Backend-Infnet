@@ -1,3 +1,11 @@
+/*
+ * TP2 — Exercício 5: Calculadora de Descontos Progressivos
+ *
+ * Enunciado:
+ * Solicite o valor de uma compra. Se maior que R$ 1000, aplique 10%; entre R$ 500 e R$ 1000, aplique 5%; abaixo de R$ 500, não há desconto.
+ * Utilize estruturas condicionais e exiba o valor original, o desconto aplicado e o valor final.
+ */
+
 import java.util.Scanner;
 
 public class CalculadoraDescontos {
