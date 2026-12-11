@@ -36,6 +36,7 @@
                                 <source>TP2/Parte03/Exercicio11/src</source>
                                 <source>TP2/Parte03/Exercicio12/src</source>
                                 <source>TP3/Exercicio01/src</source>
+                                <source>TP3/Exercicio02/src</source>
                             </sources>
                         </configuration>
                     </execution>
