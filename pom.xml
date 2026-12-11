@@ -27,6 +27,14 @@
                                 <source>TP2/Parte01/Exercicio02/src</source>
                                 <source>TP2/Parte01/Exercicio03/src</source>
                                 <source>TP2/Parte01/Exercicio04/src</source>
+                                <source>TP2/Parte02/Exercicio05/src</source>
+                                <source>TP2/Parte02/Exercicio06/src</source>
+                                <source>TP2/Parte02/Exercicio07/src</source>
+                                <source>TP2/Parte02/Exercicio08/src</source>
+                                <source>TP2/Parte03/Exercicio09/src</source>
+                                <source>TP2/Parte03/Exercicio10/src</source>
+                                <source>TP2/Parte03/Exercicio11/src</source>
+                                <source>TP2/Parte03/Exercicio12/src</source>
                             </sources>
                         </configuration>
                     </execution>
