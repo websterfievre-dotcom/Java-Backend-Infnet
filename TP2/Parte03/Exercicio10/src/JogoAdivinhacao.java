@@ -1,3 +1,11 @@
+/*
+ * TP2 — Exercício 10: Jogo de Adivinhação
+ *
+ * Enunciado:
+ * O usuário deve descobrir um número aleatório entre 1 e 100. Informe se o palpite é maior ou menor que o número sorteado até acertar.
+ * Utilize um laço de repetição e a classe Random.
+ */
+
 import java.util.Scanner;
 import java.util.Random;
 
