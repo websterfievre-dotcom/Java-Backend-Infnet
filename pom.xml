@@ -14,6 +14,12 @@
             <version>5.11.4</version>
             <scope>test</scope>
         </dependency>
+        <dependency>
+            <groupId>org.mockito</groupId>
+            <artifactId>mockito-core</artifactId>
+            <version>5.14.2</version>
+            <scope>test</scope>
+        </dependency>
     </dependencies>
     <build>
         <plugins>
@@ -67,6 +73,7 @@
                                 <source>AT1/Exercicio11/src</source>
                                 <source>AT1/Exercicio12/src</source>
                                 <source>TP4/src/main/java</source>
+                                <source>TP5/src/main/java</source>
                             </sources>
                         </configuration>
                     </execution>
@@ -74,7 +81,7 @@
                         <id>tp4-test-sources</id>
                         <phase>generate-test-sources</phase>
                         <goals><goal>add-test-source</goal></goals>
-                        <configuration><sources><source>TP4/src/test/java</source></sources></configuration>
+                        <configuration><sources><source>TP4/src/test/java</source><source>TP5/src/test/java</source></sources></configuration>
                     </execution>
                 </executions>
             </plugin>
