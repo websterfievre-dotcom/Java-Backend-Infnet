@@ -1,3 +1,11 @@
+/*
+ * TP2 — Exercício 11: Sequência Numérica Personalizada
+ *
+ * Enunciado:
+ * Solicite um valor inicial e um incremento. Exiba uma sequência a partir do valor inicial, aumentando de acordo com o incremento até ultrapassar 100.
+ * Utilize um laço de repetição e separe os números por vírgulas.
+ */
+
 import java.util.Scanner;
 
 public class SequenciaNumerica {
