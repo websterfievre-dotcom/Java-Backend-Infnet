@@ -48,6 +48,16 @@
                                 <source>TP3/Exercicio11/src</source>
                                 <source>TP3/Exercicio12/src</source>
                                 <source>AT1/Exercicio02/src</source>
+                                <source>AT1/Exercicio03/src</source>
+                                <source>AT1/Exercicio04/src</source>
+                                <source>AT1/Exercicio05/src</source>
+                                <source>AT1/Exercicio06/src</source>
+                                <source>AT1/Exercicio07/src</source>
+                                <source>AT1/Exercicio08/src</source>
+                                <source>AT1/Exercicio09/src</source>
+                                <source>AT1/Exercicio10/src</source>
+                                <source>AT1/Exercicio11/src</source>
+                                <source>AT1/Exercicio12/src</source>
                             </sources>
                         </configuration>
                     </execution>
