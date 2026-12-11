@@ -1,3 +1,11 @@
+/*
+ * TP2 — Exercício 7: Calculadora de Imposto de Renda
+ *
+ * Enunciado:
+ * Solicite o salário bruto anual e calcule o imposto de renda a pagar com base em alíquotas definidas no código. Utilize faixas de renda progressivas e estruturas condicionais.
+ * Exiba o imposto a pagar e o salário líquido.
+ */
+
 import java.util.Scanner;
 
 public class CalculadoraImpostoRenda {
