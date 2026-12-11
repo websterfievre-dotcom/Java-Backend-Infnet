@@ -1,3 +1,11 @@
+/*
+ * TP2 — Exercício 6: Verificador de Ano Bissexto
+ *
+ * Enunciado:
+ * Peça um ano ao usuário e verifique se ele é bissexto.
+ * Utilize estruturas condicionais e exiba uma mensagem indicando se o ano é ou não bissexto.
+ */
+
 import java.util.Scanner;
 
 public class VerificadorAnoBissexto {
