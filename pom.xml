@@ -7,6 +7,14 @@
         <maven.compiler.release>21</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
+    <dependencies>
+        <dependency>
+            <groupId>org.junit.jupiter</groupId>
+            <artifactId>junit-jupiter</artifactId>
+            <version>5.11.4</version>
+            <scope>test</scope>
+        </dependency>
+    </dependencies>
     <build>
         <plugins>
             <plugin>
@@ -58,8 +66,15 @@
                                 <source>AT1/Exercicio10/src</source>
                                 <source>AT1/Exercicio11/src</source>
                                 <source>AT1/Exercicio12/src</source>
+                                <source>TP4/src/main/java</source>
                             </sources>
                         </configuration>
+                    </execution>
+                    <execution>
+                        <id>tp4-test-sources</id>
+                        <phase>generate-test-sources</phase>
+                        <goals><goal>add-test-source</goal></goals>
+                        <configuration><sources><source>TP4/src/test/java</source></sources></configuration>
                     </execution>
                 </executions>
             </plugin>
@@ -67,6 +82,11 @@
                 <groupId>org.apache.maven.plugins</groupId>
                 <artifactId>maven-compiler-plugin</artifactId>
                 <version>3.13.0</version>
+            </plugin>
+            <plugin>
+                <groupId>org.apache.maven.plugins</groupId>
+                <artifactId>maven-surefire-plugin</artifactId>
+                <version>3.5.2</version>
             </plugin>
         </plugins>
     </build>
