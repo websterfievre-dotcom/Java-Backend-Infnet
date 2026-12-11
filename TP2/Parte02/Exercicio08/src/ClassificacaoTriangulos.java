@@ -1,3 +1,11 @@
+/*
+ * TP2 — Exercício 8: Classificação de Triângulos
+ *
+ * Enunciado:
+ * Solicite os comprimentos de três lados de um triângulo e determine se ele é equilátero, isósceles ou escaleno.
+ * Utilize estruturas condicionais e verifique se as medidas formam um triângulo válido.
+ */
+
 import java.util.Scanner;
 
 public class ClassificacaoTriangulos {
