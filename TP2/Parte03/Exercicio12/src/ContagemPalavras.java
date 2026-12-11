@@ -1,3 +1,11 @@
+/*
+ * TP2 — Exercício 12: Contagem de Palavras
+ *
+ * Enunciado:
+ * Solicite uma frase e conte quantas palavras ela contém.
+ * Utilize um laço de repetição e o método split() para separar as palavras. Exiba o total.
+ */
+
 import java.util.Scanner;
 
 public class ContagemPalavras {
