@@ -74,6 +74,7 @@
                                 <source>AT1/Exercicio12/src</source>
                                 <source>TP4/src/main/java</source>
                                 <source>TP5/src/main/java</source>
+                                <source>TP6/src</source>
                             </sources>
                         </configuration>
                     </execution>
