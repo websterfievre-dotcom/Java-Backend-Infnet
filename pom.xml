@@ -43,6 +43,7 @@
                                 <source>TP3/Exercicio06/src</source>
                                 <source>TP3/Exercicio07/src</source>
                                 <source>TP3/Exercicio08/src</source>
+                                <source>TP3/Exercicio09/src</source>
                             </sources>
                         </configuration>
                     </execution>
